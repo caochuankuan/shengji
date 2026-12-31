@@ -1,0 +1,1 @@
+-keep class com.shengji.asr.engine.Native { *; }

@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+native/build/
+native/tinyasr/Cargo.lock
+native/tinyasr/target/
+app/src/main/jniLibs/
+app/src/main/assets/models/
+*.apk
